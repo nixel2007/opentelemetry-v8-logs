@@ -89,7 +89,7 @@
         "description": "Пользователь 1С в трассах (user.name)",
         "type": "query",
         "datasource": { "type": "tempo", "uid": "${ds_tempo}" },
-        "query": { "type": 1, "label": "user.name", "refId": "user" },
+        "query": { "type": 1, "label": "span.user.name", "refId": "user" },
         "refresh": 2,
         "sort": 1,
         "multi": true,
